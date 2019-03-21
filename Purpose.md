@@ -1,0 +1,2 @@
+# Our purpose
+The goal of the platform is to speed up the process of hiring experienced specialists by companies and at the same time give talents the opportunity to present their skills and wishes in an accessible and objective way so that they can quickly find a job in the company.
