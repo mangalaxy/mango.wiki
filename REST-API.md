@@ -1,4 +1,4 @@
-# MANGO HTTP API
+# MANGO REST API
 
 ### Ресурсы
 
