@@ -70,7 +70,7 @@ string - String (Java)
          "id": 5,  
          "city": "Hamburg",  
          "country": "Germany"  
-      },   
+      }   
    },
    "photoURL": "https://randomuser.me/api/portraits/men/32.jpg",
    "jobRole": "Software Engineering",
@@ -86,7 +86,9 @@ string - String (Java)
    "salary": 150 000.00,
    "links": {
       "portfolio": "www.example.portfolio.org",
-      "blog": "www.example.org/blog"
+      "blog": "www.example.org/blog",
+      "personal": "www.personal.info",
+      "linkedIn": "www.linkedin.org/arthur-van-hoff"
    },
    "expectations": ["Start-up company","Outsourcing company","Product company"],
    "experience": [
@@ -100,7 +102,11 @@ string - String (Java)
    ],
    "educations": [
       {
-         ""
+         "institution": "Univeritat der Kunste Berlin",
+         "specialization": "Art Director",
+         "degree": "Associate",
+         "startDate": 2016-03-01,
+         "endDate": 2017-07-01
       }
    ]
 }
