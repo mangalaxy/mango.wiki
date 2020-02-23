@@ -94,7 +94,13 @@ string - String (Java)
          "company": "Spikework",
          "position": "Senior Python Engineer",
          "startDate": 2017-03-01,
-         "endDate": 2019-07-01
+         "endDate": 2019-07-01,
+         "description": "I've developed a backend part of our commercial product."
+      }
+   ],
+   "educations": [
+      {
+         ""
       }
    ]
 }
